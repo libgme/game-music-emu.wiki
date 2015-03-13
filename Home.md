@@ -1,42 +1,21 @@
-# Welcome
+# game-music-emu has moved!
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Since it looks like it's [time to leave our old code hosting location](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html), I've taken the liberty of moving the game-music-emu project over to Bitbucket.
 
-## Wiki features
+Blargg asked me back in June 2014 to go ahead and take over maintenance if I wanted... and the long delay in the interim is a pretty accurate indicator of how badly I really wanted to do it. But I would feel bad if the code just went away so I'll at least make sure it lands safely somewhere.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+## Source
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+The source code has been converted from a Subversion repository to use [Git](http://www.git-scm.com/). The Bitbucket importer is sadly quite basic, so I ended up having to re-do the import myself, but the logs should all be there (aside from one "unknown" I let creep in as an author somehow).
 
-Go ahead and try:
+## Old Issues / Wiki pages
 
-```
-$ git clone https://mpyne@bitbucket.org/mpyne/game-music-emu.git/wiki
-```
+I'll see about porting old wikis if useful. But the couple dozen bug reports are more difficult to import (at least from my end, since I'm not an admin of the old site).
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+I have at least opened up this repository to issues and wiki changes, so please feel free to copy your old bugs if you're still running into them.
 
-## Syntax highlighting
+# Building
 
+Nothing much has changed in the last few years since I added the CMake buildsystem in the first place. We still use CMake to build, it still works on Windows, Linux, Mac. Please read the readme.txt for more details
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+ - Michael Pyne, 2015-03-12
