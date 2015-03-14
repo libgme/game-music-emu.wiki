@@ -8,6 +8,10 @@ Blargg asked me back in June 2014 to go ahead and take over maintenance if I wan
 
 The source code has been converted from a Subversion repository to use [Git](http://www.git-scm.com/). The Bitbucket importer is sadly quite basic, so I ended up having to re-do the import myself, but the logs should all be there (aside from one "unknown" I let creep in as an author somehow).
 
+## Source
+
+The last released tarball (for version 0.6.0) is available from the [Downloads](/mpyne/game-music-emu/downloads) page.
+
 ## Old Issues / Wiki pages
 
 I'll see about porting old wikis if useful. But the couple dozen bug reports are more difficult to import (at least from my end, since I'm not an admin of the old site).
