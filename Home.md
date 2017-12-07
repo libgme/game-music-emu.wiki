@@ -1,14 +1,18 @@
-# game-music-emu has moved!
+# game-music-emu
 
-game-music-emu moved to Bitbucket in 2015 since the old Google Code repository was [closed down](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html).  Blargg (the original author) no longer has time to maintain the code, so it's being kept on life support by Michael Pyne.
+game-music-emu is a collection of audio emulators for assorted video game console hardware.  It was originally developed by Blargg and used as the basis for several other software products before being converted into a library.  It was then fixed to build on additional platforms and is used to support audio plugins for other libraries, such as [GStreamer](https://gstreamer.freedesktop.org/) and [FFmpeg](https://ffmpeg.org/ffmpeg-formats.html#libgme).
 
-The latest release is version 0.6.1 to address some **security vulnerabilities** [noted by Chris Evans](https://scarybeastsecurity.blogspot.gr/2016/12/redux-compromising-linux-using-snes.html) that could result in arbitrary code execution in the fact of malicious SPC audio.  Note that 0.6.1 also includes other changes since the previous release, though none are major.
+## Latest Release
+
+The latest release is version 0.6.2 to address another security vulnerability, this one in the NSF Enhanced (NSFE) emulator code.  See Issue #14 for additional details, or CVE-2017-17446.
+
+Some other minor additional changes and hardening fixes had been committed since the 0.6.1 a year ago but have been pushed back to the next release.
 
 ## Source
 
-The last released tarball (for version 0.6.1) is available from the [Downloads](/mpyne/game-music-emu/downloads) page.
+The last released tarball (for version 0.6.2) is available from the [Downloads](/mpyne/game-music-emu/downloads) page.
 
- - Michael Pyne, 2016-12-14
+ - Michael Pyne, 2017-12-06
 
 # Building game-music-emu
 
@@ -65,3 +69,7 @@ From there just run `./player /path/to/file` on any supported file type.
 # Contact
 
 If you have issues building you can contact Michael Pyne at mpyne at kde org.  I know a bit about emulation but absolutely nothing about the actual internals of how any of the emulator cores operate, so you'll still need to ask blargg or someone else if you have troubles with the actual operation of the emulators. But fair warning, no one else seems to still be around.
+
+# Old Location
+
+game-music-emu moved to Bitbucket in 2015 since the old Google Code repository was [closed down](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html).  Blargg (the original author) no longer has time to maintain the code, so it's being kept on life support by Michael Pyne.  If you're interested in continuing development or maintenance please get in touch, though I will continue to provide security and other minor fixes as I can in the meantime.
