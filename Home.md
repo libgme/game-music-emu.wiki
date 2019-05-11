@@ -66,6 +66,10 @@ To test the library, you can use the included (and very simple) GUI player appli
 
 From there just run `./player /path/to/file` on any supported file type.
 
+## Bindings
+
+There are unofficial Rust-based bindings to game-music-emu. See https://github.com/JayPavlina/Game-Music-Emu-Rust
+
 # Contact
 
 If you have issues building you can contact Michael Pyne at mpyne at kde org.  I know a bit about emulation but absolutely nothing about the actual internals of how any of the emulator cores operate, so you'll still need to ask blargg or someone else if you have troubles with the actual operation of the emulators. But fair warning, no one else seems to still be around.
