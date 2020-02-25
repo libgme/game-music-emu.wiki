@@ -4,15 +4,15 @@ game-music-emu is a collection of audio emulators for assorted video game consol
 
 ## Latest Release
 
-The latest release is version 0.6.2 to address another security vulnerability, this one in the NSF Enhanced (NSFE) emulator code.  See Issue #14 for additional details, or CVE-2017-17446.
+The latest release is version 0.6.3, which includes a couple of years' worth of feature changes and bugfixes.
 
-Some other minor additional changes and hardening fixes had been committed since the 0.6.1 a year ago but have been pushed back to the next release.
+The next version will including minor API changes and thus be a 0.7.x release.
 
 ## Source
 
-The last released tarball (for version 0.6.2) is available from the [Downloads](/mpyne/game-music-emu/downloads) page.
+The last released tarball (for version 0.6.3) is available from the [Downloads](/mpyne/game-music-emu/downloads) page.
 
- - Michael Pyne, 2017-12-06
+ - Michael Pyne, 2020-02-24
 
 # Building game-music-emu
 
@@ -23,8 +23,8 @@ Then you'll need to do something like this: (note these are Linux/UNIX instructi
 
 ```
 #!sh
-$ tar xjvf game-music-emu-0.6.1.tar.bz2
-$ cd game-music-emu-0.6.1
+$ tar xjvf game-music-emu-0.6.3.tar.bz2
+$ cd game-music-emu-0.6.3
 $ mkdir build
 $ cd build
 $ cmake ../ -DCMAKE_INSTALL_PREFIX=/usr/local # See below for more options
@@ -53,6 +53,18 @@ $ make && sudo make install
 | Sega VGM/VGZ | -DUSE_GME_VGM=0 |
 
 Note that some emulator code is shared.  For instance the audio processing code used by Spectrum ZX happened to also be used by PC Engine, so if you select PC Engine and disable Spectrum ZX, you may notice a bit of code still being used, but this is not an error.
+
+## Other CMake flags
+
+| Feature | CMake option |
+| ---- | ----- |
+| SPC isolated echo buffer   | -DGME_SPC_ISOLATED_ECHO_BUFFER=ON (off by default) |
+| MAME YM2612 emulator (VGM/VGZ) (**GPL licensed**) | -DGME_YM2612_EMU=MAME |
+| GENS YM2612 emulator (VGM/VGZ) | -DGME_YM2612_EMU=GENS |
+| "Nuked" YM2612 emulator (VGM/VGZ) | -DGME_YM2612_EMU=Nuked |
+| Build framework instead of a dylib (macOS only)  | -DBUILD_FRAMEWORK=ON (off by default) |
+| Enable undefined behavior runtime error checker  | -DENABLE_UBSAN=OFF (on by default) |
+| Build static library  | -DBUILD_SHARED_LIBS=OFF (on by default) |
 
 ## Detecting conditionally compiled emulators
 
