@@ -10,7 +10,7 @@ The next version will including minor API changes and thus be a 0.7.x release.
 
 ## Source
 
-The last released tarball (for version 0.6.3) is available from the [Downloads](/mpyne/game-music-emu/downloads) page.
+The last released tarball (for version 0.6.3) is available from the [Releases](https://github.com/libgme/game-music-emu/releases) page.
 
  - Michael Pyne, 2020-02-24
 
