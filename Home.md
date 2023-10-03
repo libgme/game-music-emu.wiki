@@ -86,6 +86,6 @@ There are unofficial Rust-based bindings to game-music-emu. See https://github.c
 
 If you have issues building you can contact Michael Pyne at mpyne at kde org.  I know a bit about emulation but absolutely nothing about the actual internals of how any of the emulator cores operate, so you'll still need to ask blargg or someone else if you have troubles with the actual operation of the emulators. But fair warning, no one else seems to still be around.
 
-# Old Location
+# Old Locations
 
 game-music-emu first time moved to Bitbucket in 2015 since the old Google Code repository was [closed down](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html). Blargg (the original author) no longer has time to maintain the code, so it's being kept on life support by Michael Pyne. If you're interested in continuing development or maintenance please get in touch, though I will continue to provide security and other minor fixes as I can in the meantime. After the long time passed, the game-music-emu got been picked-up by Vitaly Novichkov and placed on the GitHub to continue it's maintenance since Michael Pyne doesn't appear online for a whole year and doesn't responce on any letters and messages.
