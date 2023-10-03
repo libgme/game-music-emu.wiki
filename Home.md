@@ -16,7 +16,7 @@ The last released tarball (for version 0.6.3) is available from the [Releases](h
 
 # Building game-music-emu
 
-You'll need at least [CMake](http://cmake.org/) version 2.6.
+You'll need at least [CMake](http://cmake.org/) version 3.0.
 
 Then you'll need to do something like this: (note these are Linux/UNIX instructions.  Although CMake should work on Mac OS X and Windows I don't have those systems available to test, and you can always still build it yourself like you could before :P):
 
