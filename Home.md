@@ -6,8 +6,6 @@ game-music-emu is a collection of audio emulators for assorted video game consol
 
 The latest release is version 0.6.3, which includes a couple of years' worth of feature changes and bugfixes.
 
-The next version will including minor API changes and thus be a 0.7.x release.
-
 ## Source
 
 The last released tarball (for version 0.6.3) is available from the [Releases](https://github.com/libgme/game-music-emu/releases) page.
