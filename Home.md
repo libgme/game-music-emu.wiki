@@ -86,4 +86,10 @@ If you have issues building you can contact Vitaly Novichkov at admin at wohlnet
 
 # Old Locations
 
-game-music-emu first time moved to Bitbucket in 2015 since the old Google Code repository was [closed down](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html). Blargg (the original author) no longer has time to maintain the code, so it's being kept on life support by Michael Pyne. After the long time passed, the game-music-emu got been [moved to the GitHub](https://bitbucket.org/mpyne/game-music-emu/src/master/README.md) with a help of Vitaly Novichkov to continue its maintenance easier as GitHub is more convenient place for the community. If you're interested in continuing development or maintenance please get in touch, though we will continue to provide security and other minor fixes as we can in the meantime.
+game-music-emu first time moved to Bitbucket in 2015 since the old Google Code repository was [closed down](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html). Blargg (the original author) no longer had time to maintain the code, so it was kept on life support by Michael Pyne.
+
+He then ran out of time to maintain the code and so after a long time had passed, game-music-emu was [moved to GitHub](https://bitbucket.org/mpyne/game-music-emu/src/master/README.md) with the help of Vitaly Novichkov to continue development at a more convenient place for the community.
+
+# Contributions Welcome
+
+If you're interested in continuing development, maintenance, testing or other work, please get in touch! We will continue to provide security and other minor fixes as we can in the meantime.
