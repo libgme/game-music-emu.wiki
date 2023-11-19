@@ -61,7 +61,7 @@ Note that some emulator code is shared.  For instance the audio processing code 
 | GENS YM2612 emulator (VGM/VGZ) | -DGME_YM2612_EMU=GENS |
 | "Nuked" YM2612 emulator (VGM/VGZ) | -DGME_YM2612_EMU=Nuked |
 | Build framework instead of a dylib (macOS only)  | -DBUILD_FRAMEWORK=ON (off by default) |
-| Enable undefined behavior runtime error checker  | -DENABLE_UBSAN=OFF (on by default) |
+| Enable undefined behavior runtime error checker  | -DENABLE_UBSAN=ON (off by default) |
 | Build static library  | -DBUILD_SHARED_LIBS=OFF (on by default) |
 
 ## Detecting conditionally compiled emulators
