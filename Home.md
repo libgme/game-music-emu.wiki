@@ -21,8 +21,8 @@ Then you'll need to do something like this: (note these are Linux/UNIX instructi
 ## Linux/UNIX
 ```
 #!sh
-$ tar xjvf game-music-emu-0.6.3.tar.bz2
-$ cd game-music-emu-0.6.3
+$ tar xjvf libgme-0.6.4-src.tar.bz2
+$ cd libgme-0.6.4
 $ mkdir build
 $ cd build
 $ cmake ../ -DCMAKE_INSTALL_PREFIX=/usr/local # See below for more options
