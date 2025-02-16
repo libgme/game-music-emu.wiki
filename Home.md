@@ -21,7 +21,7 @@ Then you'll need to do something like this: (note these are Linux/UNIX instructi
 ## Linux/UNIX
 ```
 #!sh
-$ tar xjvf libgme-0.6.4-src.tar.bz2
+$ tar xzvf libgme-0.6.4-src.tar.gz
 $ cd libgme-0.6.4
 $ mkdir build
 $ cd build
